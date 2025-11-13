@@ -1,0 +1,59 @@
+:host {
+  display: flex;
+  align-items: center;
+  padding-top: 125px;
+  padding-bottom: 155px;
+  gap: 60px;
+
+  h1 {
+    font-size: 34px;
+    color: var(--gray-orange);
+    margin-bottom: 45px;
+
+    span {
+      color: var(--pastel-orange);
+    }
+  }
+
+  .praisers {
+    display: grid;
+    grid-template-columns: repeat(2, 1fr);
+    grid-template-rows: repeat(2, 1fr);
+    gap: 40px;
+    margin-bottom: 58px;
+  }
+
+  .praiser {
+    display: flex;
+    gap: 16px;
+  }
+
+  .praiser__content {
+    display: flex;
+    flex-direction: column;
+    gap: 2px;
+  }
+
+  .praiser__title {
+    color: var(--pastel-orange);
+  }
+
+  .praiser__description {
+    margin: 0;
+    color: var(--gray-orange);
+  }
+
+  .hero-image {
+    width: 520px;
+    height: 340px;
+  }
+
+  .hero__actions {
+    .button {
+      padding: 22px 54px;
+      color: var(--dark-brown);
+      background-color: var(--orange);
+      border: 0;
+    }
+  }
+}

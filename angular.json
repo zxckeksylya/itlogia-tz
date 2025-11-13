@@ -45,11 +45,7 @@
                 "glob": "**/*",
                 "input": "public"
               },
-              {
-                "glob": "**/*",
-                "input": "src/assets",
-                "output": "/assets"
-              }
+              "src/assets"
             ],
             "styles": ["node_modules/normalize.css/normalize.css", "src/styles.css"]
           },
@@ -68,13 +64,7 @@
                 }
               ],
               "outputHashing": "all",
-              "assets": [
-                {
-                  "glob": "**/*",
-                  "input": "src/assets",
-                  "output": "/assets"
-                }
-              ]
+              "assets": ["src/assets"]
             },
             "development": {
               "optimization": false,

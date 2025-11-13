@@ -1,0 +1,33 @@
+:host {
+  display: block;
+
+  .header {
+    padding: 16px 20px;
+    margin: 0 auto;
+    display: flex;
+    max-width: 1200px;
+    align-items: center;
+    gap: 250px;
+  }
+
+  .logo {
+    display: flex;
+    gap: 8px;
+    align-items: center;
+
+    .title {
+      font-size: 18px;
+      color: var(--pastel-orange);
+    }
+  }
+
+  .menu {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: 50px;
+    list-style-type: none;
+    color: var(--gray-orange);
+    font-size: 12px;
+  }
+}
