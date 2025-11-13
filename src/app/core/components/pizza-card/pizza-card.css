@@ -1,0 +1,40 @@
+:host {
+  display: flex;
+  position: relative;
+  flex-direction: column;
+  align-items: center;
+  justify-content: space-between;
+
+  gap: 17px;
+
+  padding: 198px 20px 15px;
+
+  .img {
+    position: absolute;
+    top: 28px;
+  }
+
+  .title {
+    font-size: 14px;
+    color: var(--dark-brown);
+    text-align: center;
+  }
+
+  .description {
+    color: var(--dark-gray);
+    text-align: center;
+    font-size: 10px;
+  }
+
+  .button {
+    width: 100%;
+    padding: 17px;
+  }
+
+  .body {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    gap: 8px;
+  }
+}

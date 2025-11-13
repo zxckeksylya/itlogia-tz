@@ -1,0 +1,44 @@
+:host {
+  display: flex;
+  justify-content: space-between;
+  align-items: flex-end;
+  gap: 76px;
+
+  padding-bottom: 105px;
+
+  .content {
+    display: flex;
+    flex-direction: column;
+    gap: 76px;
+
+    .content__title {
+      font-size: 26px;
+      color: var(--gray-orange);
+
+      .content__title--accent {
+        color: var(--orange);
+      }
+    }
+
+    .content__description {
+      font-size: 12px;
+      color: var(--gray-orange);
+    }
+  }
+
+  .form {
+    display: flex;
+    flex-direction: column;
+    gap: 22px;
+    min-width: 320px;
+
+    .button {
+      padding: 22px;
+    }
+  }
+
+  .image img {
+    position: relative;
+    top: 40px;
+  }
+}

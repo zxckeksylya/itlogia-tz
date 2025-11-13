@@ -51,9 +51,6 @@
   .hero__actions {
     .button {
       padding: 22px 54px;
-      color: var(--dark-brown);
-      background-color: var(--orange);
-      border: 0;
     }
   }
 }

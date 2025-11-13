@@ -1,0 +1,17 @@
+:host {
+  display: block;
+
+  .title {
+    font-size: 26px;
+    font-weight: 300;
+    text-align: center;
+    color: var(--gray-orange);
+    margin-bottom: 54px;
+  }
+
+  .cards {
+    display: grid;
+    grid-template-columns: repeat(4, 1fr);
+    gap: 22px;
+  }
+}

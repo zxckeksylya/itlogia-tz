@@ -1,1 +1,10 @@
-<p>catalog works!</p>
+<h2 class="title">Выберите свою любимую пиццу</h2>
+<div class="cards">
+  @for (item of pizzas$ | async; track $index) {
+  <app-pizza-card
+    [title]="item.title"
+    [description]="item.description"
+    [imgAsset]="item.link"
+  ></app-pizza-card>
+  }
+</div>

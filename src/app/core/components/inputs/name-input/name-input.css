@@ -1,0 +1,13 @@
+:host {
+  .input {
+    width: 100%;
+    outline: none;
+    padding: 21px 18px;
+    font-size: 14px;
+    border: 1px solid var(--gray-orange);
+
+    &::placeholder {
+      color: var(--gray-orange);
+    }
+  }
+}

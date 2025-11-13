@@ -1,7 +1,14 @@
 :host {
   display: block;
 
+  app-header {
+    position: sticky;
+    top: 0;
+    z-index: 1;
+  }
+
   .container {
+    padding-top: 100px;
     margin: 0 auto;
     max-width: 1200px;
   }
