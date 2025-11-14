@@ -1,24 +1,27 @@
-<div class="content">
-  <h2 class="content__title">
-    <span class="content__title--accent">Хватит думать!</span><br />Доставим заказ за 30 минут!
-  </h2>
+<div class="container">
+  <div class="content">
+    <h2 class="content__title">
+      <span class="content__title--accent">Хватит думать!</span><br />Доставим заказ за 30 минут!
+    </h2>
 
-  <p class="content__description">
-    Мы гарантированно доставим вашу пиццу за 30 минут с момента оформления заказа. Если мы опоздаем
-    даже на 1 минуту - вы получаете весь заказ бесплатно и ваучер на скидку на следующий заказ. Мы
-    гордимся нашим сервисом и сделаем всё, чтобы наш клиент был доволен и не остался голодный!
-  </p>
-</div>
+    <p class="content__description">
+      Мы гарантированно доставим вашу пиццу за 30 минут с момента оформления заказа. Если мы
+      опоздаем даже на 1 минуту - вы получаете весь заказ бесплатно и ваучер на скидку на следующий
+      заказ. Мы гордимся нашим сервисом и сделаем всё, чтобы наш клиент был доволен и не остался
+      голодный!
+    </p>
+  </div>
 
-<form [formGroup]="form" class="form">
-  <app-name-input formControlName="name" placeholder="Ваше имя"></app-name-input>
+  <form [formGroup]="form" class="form" (ngSubmit)="onSubmit()">
+    <app-name-input formControlName="name" placeholder="Ваше имя"></app-name-input>
 
-  <app-address-input formControlName="address" placeholder="Адрес доставки"> </app-address-input>
-  <app-phone-input formControlName="phone" placeholder="Телефон"></app-phone-input>
+    <app-address-input formControlName="address" placeholder="Адрес доставки"> </app-address-input>
+    <app-phone-input formControlName="phone" placeholder="Телефон"></app-phone-input>
 
-  <button class="button">Оформить заказ</button>
-</form>
+    <button class="button" type="submit">Оформить заказ</button>
+  </form>
 
-<div class="image">
-  <img src="/assets/images/pizzzzza.png" alt="" />
+  <div class="image">
+    <img src="/assets/images/pizzzzza.png" alt="" />
+  </div>
 </div>

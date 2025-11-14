@@ -1,9 +1,16 @@
-<div class="header">
+<div class="header menu-wrapper">
   <a routerLink="" class="logo">
     <img src="assets/images/pizza.png" alt="Pizza" />
-    <div class="title">Pizza<br />cheff</div>
+    <div class="title">PIZZA<br />CHEFF</div>
   </a>
-  <nav class="menu-wrapper">
+
+  <button class="burger-btn" (click)="toggleMenu()" [class.active]="isMenuOpen">
+    <span></span>
+    <span></span>
+    <span></span>
+  </button>
+
+  <nav class="slide-menu" [class.show]="isMenuOpen">
     <ul class="menu">
       <li class="menu-item"><a routerLink="pizza">Пиццы</a></li>
       <li class="menu-item"><a routerLink="drinks">Напитки</a></li>
@@ -11,4 +18,5 @@
       <li class="menu-item"><a routerLink="contacts">Контакты</a></li>
     </ul>
   </nav>
+  <div class="menu-backdrop" [class.show]="isMenuOpen" (click)="closeMenu()"></div>
 </div>

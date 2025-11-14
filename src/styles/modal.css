@@ -26,6 +26,7 @@
   overflow: hidden;
   transform: scale(0.7);
   transition: transform 0.3s ease;
+  width: 70vw;
 
   .image-modal-overlay.active & {
     transform: scale(1);

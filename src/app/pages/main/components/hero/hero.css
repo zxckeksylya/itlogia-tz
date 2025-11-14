@@ -1,12 +1,14 @@
 :host {
   display: flex;
   align-items: center;
-  padding-top: 125px;
-  padding-bottom: 155px;
+  padding: 125px 20px 155px;
   gap: 60px;
 
   h1 {
-    font-size: 34px;
+    font-family: 'Muller-extrabold', sans-serif;
+    line-height: 55px;
+    font-size: 45px;
+    letter-spacing: 0;
     color: var(--gray-orange);
     margin-bottom: 45px;
 
@@ -18,7 +20,6 @@
   .praisers {
     display: grid;
     grid-template-columns: repeat(2, 1fr);
-    grid-template-rows: repeat(2, 1fr);
     gap: 40px;
     margin-bottom: 58px;
   }
@@ -36,21 +37,71 @@
 
   .praiser__title {
     color: var(--pastel-orange);
+    text-transform: uppercase;
+    font-size: 16px;
+    font-family: 'Muller-extrabold';
   }
 
   .praiser__description {
     margin: 0;
     color: var(--gray-orange);
-  }
-
-  .hero-image {
-    width: 520px;
-    height: 340px;
+    font-size: 16px;
   }
 
   .hero__actions {
     .button {
       padding: 22px 54px;
+    }
+  }
+}
+
+@media screen and (max-width: 1240px) {
+  :host {
+    padding: 20px 10px 80px;
+    .praisers {
+      grid-template-columns: repeat(1, 1fr);
+    }
+  }
+}
+
+@media screen and (max-width: 1024px) {
+  :host {
+    flex-direction: column;
+
+    .praisers {
+      grid-template-columns: repeat(2, 1fr);
+    }
+
+    .hero-image {
+      width: 300px;
+    }
+  }
+}
+
+@media screen and (max-width: 765px) {
+  :host {
+    h1 {
+      font-size: 20px;
+      line-height: 24px;
+      text-align: center;
+    }
+
+    .praisers {
+      grid-template-columns: repeat(1, 1fr);
+    }
+
+    .praiser__title {
+      font-size: 12px;
+    }
+
+    .praiser__description {
+      font-size: 12px;
+    }
+
+    .hero__actions {
+      .button {
+        width: 100%;
+      }
     }
   }
 }

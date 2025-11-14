@@ -29,3 +29,43 @@
   font-weight: 400;
   font-display: swap;
 }
+
+@font-face {
+  font-family: 'Muller-Black';
+  src: url('./muller-black/muller-black.eot');
+  src: url('./muller-black/muller-black.eot?#iefix') format('embedded-opentype'),
+    url('./muller-black/muller-black.woff2') format('woff2'),
+    url('./muller-black/muller-black.woff') format('woff'),
+    url('./muller-black/muller-black.ttf') format('truetype'),
+    url('./muller-black/muller-black.svg#muller-black') format('svg'); /* Chrome < 4, Legacy iOS */
+}
+
+@font-face {
+  font-family: 'Muller-ExtraBold';
+  src: url('./muller-extra-bold/muller-extrabold.eot');
+  src: url('./muller-extra-bold/muller-extrabold.eot?#iefix') format('embedded-opentype'),
+    url('./muller-extra-bold/muller-extrabold.woff2') format('woff2'),
+    url('./muller-extra-bold/muller-extrabold.woff') format('woff'),
+    url('./muller-extra-bold/muller-extrabold.ttf') format('truetype'),
+    url('./muller-extra-bold/muller-extrabold.svg#muller-extrabold') format('svg');
+}
+
+@font-face {
+  font-family: 'Muller-Regular';
+  src: url('./muller-regular/muller-regular.eot');
+  src: url('./muller-regular/muller-regular.eot?#iefix') format('embedded-opentype'),
+    url('./muller-regular/muller-regular.woff2') format('woff2'),
+    url('./muller-regular/muller-regular.woff') format('woff'),
+    url('./muller-regular/muller-regular.ttf') format('truetype'),
+    url('./muller-regular/muller-regular.svg#muller-regular') format('svg');
+}
+
+@font-face {
+  font-family: 'Muller-Bold';
+  src: url('./muller-bold/muller-bold.eot');
+  src: url('./muller-bold/muller-bold.eot?#iefix') format('embedded-opentype'),
+    url('./muller-bold/muller-bold.woff2') format('woff2'),
+    url('./muller-bold/muller-bold.woff') format('woff'),
+    url('./muller-bold/muller-bold.ttf') format('truetype'),
+    url('./muller-bold/muller-bold.svg#muller-bold') format('svg');
+}

@@ -1,18 +1,30 @@
 :host {
-  display: flex;
-  justify-content: space-between;
-  align-items: flex-end;
-  gap: 76px;
+  display: block;
 
-  padding-bottom: 105px;
+  position: relative;
+
+  .container {
+    padding: 0 20px;
+    position: absolute;
+    left: 0;
+    gap: 129px;
+    display: flex;
+    justify-content: space-between;
+    align-items: flex-end;
+  }
 
   .content {
     display: flex;
     flex-direction: column;
     gap: 76px;
 
+    min-width: 377px;
+
     .content__title {
-      font-size: 26px;
+      font-family: 'Muller-extrabold';
+      letter-spacing: 0;
+      line-height: 45px;
+      font-size: 35px;
       color: var(--gray-orange);
 
       .content__title--accent {
@@ -21,7 +33,8 @@
     }
 
     .content__description {
-      font-size: 12px;
+      font-size: 16px;
+      line-height: 24px;
       color: var(--gray-orange);
     }
   }
@@ -30,7 +43,7 @@
     display: flex;
     flex-direction: column;
     gap: 22px;
-    min-width: 320px;
+    min-width: 330px;
 
     .button {
       padding: 22px;
@@ -40,5 +53,28 @@
   .image img {
     position: relative;
     top: 40px;
+    right: 51px;
+  }
+
+  @media screen and (max-width: 1240px) {
+    .image {
+      display: none;
+    }
+  }
+
+  @media screen and (max-width: 1024px) {
+    .container {
+      gap: 20px;
+      flex-direction: column;
+      align-items: center;
+    }
+    .form {
+      width: 100%;
+      min-width: 0;
+    }
+
+    .content {
+      min-width: 0;
+    }
   }
 }
