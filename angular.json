@@ -47,7 +47,8 @@
               },
               "src/assets"
             ],
-            "styles": ["node_modules/normalize.css/normalize.css", "src/styles.css"]
+            "styles": ["node_modules/normalize.css/normalize.css", "src/styles.css"],
+            "baseHref": "/itlogia-tz/"
           },
           "configurations": {
             "production": {
